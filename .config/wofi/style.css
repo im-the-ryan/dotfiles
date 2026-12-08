@@ -1,0 +1,35 @@
+* {
+    font-family: monospace;
+    font-size: 13px;
+}
+
+window {
+    margin: 0px;
+    border: none;
+    background-color: #323232;
+}
+
+#input {
+    margin: 0px;
+    padding: 2px 8px;
+    border: none;
+    border-radius: 0px;
+    color: #ffffff;
+    background-color: #323232;
+}
+
+#inner-box {
+    margin: 0px;
+    border: none;
+    background-color: #323232;
+}
+
+#outer-box {
+    margin: 0px;
+    border: none;
+    background-color: #323232;
+}
+
+#text {
+    color: #ffffff;
+}
