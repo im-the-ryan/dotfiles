@@ -83,6 +83,9 @@ output eDP-1 scale 1.1
     # Open files
     bindsym $mod+i exec $files
 
+    # Screenshot
+    bindsym F12 exec grim ~/Pictures/screenshot-$(date +'%Y-%m-%d-%H%M%S').png
+
     # Drag floating windows by holding down $mod and left mouse button.
     # Resize them with right mouse button + $mod.
     # Despite the name, also works for non-floating windows.
