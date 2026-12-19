@@ -238,11 +238,11 @@ bindsym $mod+r mode "resize"
 #
 # Read `man 5 sway-bar` for more information about this section.
 bar {
-    position bottom
+    position top
 
     # When the status_command prints a new line to stdout, swaybar updates.
     # The default just shows the current date and time.
-    status_command i3status # while $HOME/.config/sway/sway-status; do sleep 1; done
+    status_command i3status -c ~/.config/sway/i3status.conf # while $HOME/.config/sway/sway-status; do sleep 1; done
 
     Colors {
         statusline #ffffff
